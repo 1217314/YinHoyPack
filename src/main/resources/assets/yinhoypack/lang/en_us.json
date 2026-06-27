@@ -1,0 +1,13 @@
+{
+  "itemGroup.yinhoypack": "Example Mod Tab",
+  "block.yinhoypack.example_block": "Example Block",
+  "item.yinhoypack.example_item": "Example Item",
+
+  "yinhoypack.configuration.title": "YinHoyPack Configs",
+  "yinhoypack.configuration.section.yinhoypack.common.toml": "YinHoyPack Configs",
+  "yinhoypack.configuration.section.yinhoypack.common.toml.title": "YinHoyPack Configs",
+  "yinhoypack.configuration.items": "Item List",
+  "yinhoypack.configuration.logDirtBlock": "Log Dirt Block",
+  "yinhoypack.configuration.magicNumberIntroduction": "Magic Number Text",
+  "yinhoypack.configuration.magicNumber": "Magic Number"
+}
